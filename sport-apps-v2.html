@@ -278,9 +278,96 @@ body{font-family:'Nunito',-apple-system,BlinkMacSystemFont,sans-serif;background
 .tr-c{max-width:420px;margin:0 auto;padding:0 0 80px;}
 .home-v{display:flex;flex-direction:column;align-items:center;padding:30px 20px 20px;gap:8px;min-height:100vh;}
 .home-v h1{font-size:2rem;font-weight:900;text-align:center;}
+
+/* ══════════════ NEUE DESIGN-ÜBERARBEITUNG ══════════════ */
+:root{--bg:#0d1117;--surface:#161b22;--surface2:#21262d;--brd:rgba(255,255,255,.07);--muted:#7d8590;--text:#e6edf3;--green:#238636;--red:#da3633;}
+body{background:var(--bg)!important;color:var(--text)!important;font-family:'Nunito',-apple-system,BlinkMacSystemFont,sans-serif!important;}
+
+/* Nutzer-Auswahl */
+#user-picker{position:fixed;inset:0;background:linear-gradient(155deg,#0d1117 0%,#151c2c 60%,#0d1117 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9000;padding:24px;gap:18px;}
+#user-picker.hidden{display:none!important;}
+.up-logo{font-size:2.8rem;margin-bottom:4px;}
+.up-title{font-size:26px;font-weight:900;letter-spacing:-.5px;background:linear-gradient(135deg,#818cf8,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.up-sub{font-size:13px;color:var(--muted);margin-top:2px;}
+.up-card{width:100%;max-width:360px;background:rgba(255,255,255,.04);border:1.5px solid rgba(255,255,255,.08);border-radius:20px;padding:20px 18px;cursor:pointer;display:flex;align-items:center;gap:14px;text-align:left;color:#fff;font-family:'Nunito',sans-serif;transition:transform .15s,background .15s;outline:none;}
+.up-card:active{transform:scale(.97);}
+.up-p{border-color:rgba(124,58,237,.3);}
+.up-p:hover{background:rgba(124,58,237,.1);border-color:rgba(124,58,237,.5);}
+.up-b{border-color:rgba(34,211,238,.3);}
+.up-b:hover{background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.5);}
+.up-av{font-size:2.4rem;flex-shrink:0;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;}
+.up-p .up-av{background:rgba(124,58,237,.15);}
+.up-b .up-av{background:rgba(34,211,238,.15);}
+.up-nm{font-size:18px;font-weight:800;}
+.up-ds{font-size:11px;color:var(--muted);margin-top:2px;}
+.up-arr{margin-left:auto;font-size:18px;opacity:.35;flex-shrink:0;}
+
+/* Schöne Karten */
+.card{background:var(--surface)!important;border:1px solid var(--brd)!important;border-radius:14px!important;box-shadow:none!important;}
+.hdr{background:var(--bg)!important;border-bottom:1px solid var(--brd)!important;padding:10px 16px!important;}
+.tabs{background:var(--bg)!important;border-top:1px solid var(--brd)!important;}
+.tab{color:var(--muted)!important;}
+.tab.active{color:#818cf8!important;}
+
+/* Nutzerwechsel-Button */
+.usr-sw{display:flex;align-items:center;gap:4px;padding:4px 10px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:var(--muted);font-size:11px;cursor:pointer;font-family:'Nunito',sans-serif;font-weight:700;}
+
+/* Beata Tab */
+body.user-b .tab.active{color:#22d3ee!important;}
+#tab-beata{display:none;}
+body.user-b #tab-beata{display:flex!important;}
+body.user-b #tab-home{display:none!important;}
+body.user-b #tab-train{display:none!important;}
+body.user-b #tab-essen{display:none!important;}
+
+/* Schöne Macro-Badges */
+.mac-badge{display:inline-flex;align-items:center;gap:3px;padding:3px 7px;border-radius:8px;font-size:10px;font-weight:700;}
+.mac-k{background:rgba(255,255,255,.08);color:#e6edf3;}
+.mac-p{background:rgba(248,81,73,.12);color:#f85149;}
+.mac-f{background:rgba(227,179,65,.12);color:#e3b341;}
+.mac-c{background:rgba(130,80,255,.12);color:#a78bfa;}
+
+/* Bessere Sec-Header */
+.sec-hdr{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;}
+
+/* Verbesserte Fortschrittsbalken */
+.prog-bar-new{height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden;margin-bottom:4px;}
+.prog-bar-fill{height:100%;border-radius:2px;transition:width .4s;}
+
+/* Schöne Stat-Tiles */
+.stat-tile{background:var(--surface2);border-radius:12px;padding:12px 10px;text-align:center;}
+.stat-v{font-size:18px;font-weight:900;}
+.stat-l{font-size:8px;color:var(--muted);font-weight:700;text-transform:uppercase;margin-top:2px;}
+
+/* Bessere Tabs für Essen etc. */
+.vtab{flex:1;padding:8px;border-radius:9px;border:none;cursor:pointer;font-size:10px;font-weight:700;background:var(--surface2);color:var(--muted);font-family:'Nunito',sans-serif;}
+.vtab.on{background:rgba(129,140,248,.2);color:#818cf8;}
+
+/* Set-Button Verbesserung */
+.set-btn{background:var(--surface2)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:8px!important;}
+.set-btn.done{background:rgba(35,134,54,.3)!important;border-color:rgba(35,134,54,.5)!important;color:#3fb950!important;}
 </style>
 </head>
 <body>
+
+<!-- Nutzer-Auswahl -->
+<div id="user-picker">
+  <div class="up-logo">🏋️‍♂️</div>
+  <div style="text-align:center">
+    <div class="up-title">Sport Apps</div>
+    <div class="up-sub">Wähle dein Profil</div>
+  </div>
+  <button class="up-card up-p" onclick="setUser('p')">
+    <div class="up-av">💪</div>
+    <div><div class="up-nm">Philipp</div><div class="up-ds">90-Tage Challenge · Training · Essen</div></div>
+    <div class="up-arr">→</div>
+  </button>
+  <button class="up-card up-b" onclick="setUser('b')">
+    <div class="up-av">🏊‍♀️</div>
+    <div><div class="up-nm">Beata</div><div class="up-ds">Bandscheiben Training · Aqua &amp; Kraft</div></div>
+    <div class="up-arr">→</div>
+  </button>
+</div>
 
 <!-- 90TC App (home, essen, cfg) -->
 <div id="app"></div>
@@ -382,11 +469,13 @@ body{font-family:'Nunito',-apple-system,BlinkMacSystemFont,sans-serif;background
 </div>
 
 <!-- V2 Bottom Tabs -->
-<div id="v2-tabs" class="tabs" style="display:flex">
+<div id="v2-tabs" class="tabs" style="display:none">
   <button class="tab" id="tab-home" onclick="switchV2('home')">🏠<span>Start</span></button>
   <button class="tab" id="tab-train" onclick="switchV2('train')">💪<span>Training</span></button>
   <button class="tab" id="tab-essen" onclick="switchV2('essen')">🍽️<span>Essen</span></button>
+  <button class="tab" id="tab-beata" onclick="switchV2('bandscheiben')">🏊‍♀️<span>Training</span></button>
   <button class="tab" id="tab-cfg" onclick="switchV2('cfg')">⚙️<span>Setup</span></button>
+  <button class="usr-sw" id="usr-sw-btn" onclick="pickUser()" style="margin-left:auto;margin-right:6px" title="Nutzer wechseln"></button>
 </div>
 
 <div id="printArea" style="display:none"></div>
@@ -943,24 +1032,45 @@ const DS=["So","Mo","Di","Mi","Do","Fr","Sa"];
 
 
 
-let state={page:"home",config:null,date:new Date().toISOString().slice(0,10),logs:{},workouts:{},meals:{},measures:{},selDay:0,selWeek:null,eView:"tag",shopMode:"woche",pickSlot:null,pickDate:null,gkView:"plan",gkSearch:"",allSearch:''};
+let state={user:null,page:"home",config:null,date:new Date().toISOString().slice(0,10),logs:{},workouts:{},meals:{},measures:{},selDay:0,selWeek:null,eView:"tag",shopMode:"woche",pickSlot:null,pickDate:null,gkView:"plan",gkSearch:"",allSearch:''};
+
+// ═══════════════ NUTZER ═══════════════
+function pfx(){return(state.user||"p")+"-90tc-";}
+function setUser(u){
+  state.user=u;
+  state.config=null;state.logs={};state.workouts={};state.meals={};state.measures={};
+  state.page=u==="b"?"bandscheiben":"home";
+  document.body.className=u==="b"?"user-b":"user-p";
+  let sw=document.getElementById("usr-sw-btn");
+  if(sw)sw.textContent=u==="b"?"💪 Philipp":"🏊‍♀️ Beata";
+  document.getElementById("user-picker").classList.add("hidden");
+  document.getElementById("v2-tabs").style.display="flex";
+  localStorage.setItem("sport-active-user",u);
+  load();
+}
+function pickUser(){
+  document.getElementById("user-picker").classList.remove("hidden");
+  document.getElementById("v2-tabs").style.display="none";
+  document.getElementById("app").style.display="none";
+  document.getElementById("bt-app").style.display="none";
+}
 
 // ═══════════════ STORAGE ═══════════════
 async function load(){
   try{
-    let c=await window.storage.get("90tc-c");if(c)state.config=JSON.parse(c.value);
-    let l=await window.storage.get("90tc-l");if(l)state.logs=JSON.parse(l.value);
-    let w=await window.storage.get("90tc-w");if(w)state.workouts=JSON.parse(w.value);
-    let m=await window.storage.get("90tc-m");if(m)state.meals=JSON.parse(m.value);
-    let ms=await window.storage.get("90tc-ms");if(ms)state.measures=JSON.parse(ms.value);
+    let c=await window.storage.get(pfx()+"c");if(c)state.config=JSON.parse(c.value);
+    let l=await window.storage.get(pfx()+"l");if(l)state.logs=JSON.parse(l.value);
+    let w=await window.storage.get(pfx()+"w");if(w)state.workouts=JSON.parse(w.value);
+    let m=await window.storage.get(pfx()+"m");if(m)state.meals=JSON.parse(m.value);
+    let ms=await window.storage.get(pfx()+"ms");if(ms)state.measures=JSON.parse(ms.value);
   }catch(e){}
   render();
 }
-async function saveConfig(){try{await window.storage.set("90tc-c",JSON.stringify(state.config));}catch(e){}}
-async function saveLogs(){try{await window.storage.set("90tc-l",JSON.stringify(state.logs));}catch(e){}}
-async function saveWo(){try{await window.storage.set("90tc-w",JSON.stringify(state.workouts));}catch(e){}}
-async function saveMeals(){try{await window.storage.set("90tc-m",JSON.stringify(state.meals));}catch(e){}}
-async function saveMeasures(){try{await window.storage.set("90tc-ms",JSON.stringify(state.measures));}catch(e){}}
+async function saveConfig(){try{await window.storage.set(pfx()+"c",JSON.stringify(state.config));}catch(e){}}
+async function saveLogs(){try{await window.storage.set(pfx()+"l",JSON.stringify(state.logs));}catch(e){}}
+async function saveWo(){try{await window.storage.set(pfx()+"w",JSON.stringify(state.workouts));}catch(e){}}
+async function saveMeals(){try{await window.storage.set(pfx()+"m",JSON.stringify(state.meals));}catch(e){}}
+async function saveMeasures(){try{await window.storage.set(pfx()+"ms",JSON.stringify(state.measures));}catch(e){}}
 
 // ═══════════════ HELPERS ═══════════════
 function pD(s){let[y,m,d]=s.split("-");return new Date(y,m-1,d);}
@@ -1076,6 +1186,13 @@ var D={"aqua":{"icon":"🏊‍♀️","c":"#2e8bc0","c2":"#1a6fa0","bg":"linear-
 function render(){
   let app=document.getElementById("app");
   let btApp=document.getElementById("bt-app");
+  if(!state.user){
+    app.style.display="none";btApp.style.display="none";
+    document.getElementById("v2-tabs").style.display="none";
+    document.getElementById("user-picker").classList.remove("hidden");
+    return;
+  }
+  document.getElementById("user-picker").classList.add("hidden");
   if(state.page==="bandscheiben"){
     app.style.display="none";btApp.style.display="block";
     document.getElementById("v2-tabs").style.display="flex";
@@ -1098,7 +1215,8 @@ function render(){
     else if(state.page==="train")pageTitle="Training";
     else if(state.page==="essen")pageTitle="Essen & Rezepte";
     else if(state.page==="cfg")pageTitle="Setup";
-    app.innerHTML=`<div class="hdr"><span class="logo" style="font-size:13px">🏠 ${pageTitle}</span><span style="font-size:9px;color:#64748b">${state.config?("W"+wi.week+" · "+ct.kcal+"kcal"):""}</span></div><div class="main">${content}</div>`;
+    let uLabel=state.user==="b"?"🏊‍♀️ Beata":"💪 Philipp";
+    app.innerHTML=`<div class="hdr" style="display:flex;align-items:center;justify-content:space-between"><span class="logo" style="font-size:13px">🏠 ${pageTitle}</span><span style="display:flex;align-items:center;gap:8px"><span style="font-size:9px;color:#64748b">${state.config?("W"+wi.week+" · "+ct.kcal+"kcal"):""}</span><button class="usr-sw" onclick="pickUser()" style="font-size:10px">${uLabel}</button></span></div><div class="main">${content}</div>`;
   }catch(e){
     app.innerHTML=`<div style="padding:20px;color:#f43f5e;font-size:13px"><b>Fehler:</b><br>${e.message||e}<br><small>${e.stack||""}</small></div>`;
   }
@@ -1110,10 +1228,14 @@ function renderHome(wi,ct){
   let today=state.date;
   let dm=state.config?SLOTS.map(sl=>({...sl,meal:getMeal(today,sl.key)})):[];
   let hasAnyMeal=dm.some(s=>s.meal);
+  let uName=state.user==="b"?"Beata":"Philipp";
+  let uEm=state.user==="b"?"🏊‍♀️":"💪";
+  let hour=new Date().getHours();
+  let greet=hour<12?"Guten Morgen":hour<18?"Hallo":"Guten Abend";
   return `<div style="padding-bottom:10px">
 <div style="text-align:center;padding:14px 0 8px">
-<div style="font-size:2.2rem">🏊‍♀️💪</div>
-<div style="font-size:18px;font-weight:800;margin:4px 0">Sport Apps</div>
+<div style="font-size:2.2rem">${uEm}</div>
+<div style="font-size:18px;font-weight:800;margin:4px 0">${greet}, ${uName}!</div>
 <div style="font-size:10px;color:#64748b">Dein persönliches Training & Ernährungs-Hub</div>
 </div>
 
@@ -1677,12 +1799,7 @@ function switchV2(page){
     render();
   }
 }
-// Init tabs
-document.addEventListener('DOMContentLoaded', function(){
-  document.querySelectorAll('#v2-tabs .tab').forEach(function(t){
-    t.classList.toggle('active', t.id==='tab-home');
-  });
-});
+// Init tabs — active state is managed in switchV2()
 
 
 // ─── Beata Training JS ───────────────────────────────────────────────────────
@@ -1867,12 +1984,12 @@ function showEqFor(mode){
 // ─── Init ───────────────────────────────────────────────────────────────────
 window.addEventListener('load', function(){
   loadEq();
-  load().then(function(){
-    // Set initial tab active state
-    document.querySelectorAll('#v2-tabs .tab').forEach(function(t){
-      t.classList.toggle('active', t.id==='tab-home');
-    });
-  });
+  var savedUser=localStorage.getItem('sport-active-user');
+  if(savedUser==='p'||savedUser==='b'){
+    setUser(savedUser);
+  } else {
+    render();
+  }
 });
 </script>
 </body>
