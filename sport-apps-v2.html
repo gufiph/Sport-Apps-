@@ -346,6 +346,97 @@ body.user-b #tab-essen{display:none!important;}
 /* Set-Button Verbesserung */
 .set-btn{background:var(--surface2)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:8px!important;}
 .set-btn.done{background:rgba(35,134,54,.3)!important;border-color:rgba(35,134,54,.5)!important;color:#3fb950!important;}
+
+/* ── Redesign: Page Header ── */
+.hdr{padding:12px 16px!important;display:flex;align-items:center;justify-content:space-between;}
+.hdr-title{font-size:15px;font-weight:800;color:var(--text);}
+.hdr-right{display:flex;align-items:center;gap:8px;}
+
+/* ── Redesign: Cards ── */
+.card{padding:14px!important;}
+.section-hdr{font-size:10px!important;font-weight:800!important;color:var(--muted)!important;letter-spacing:1.2px!important;text-transform:uppercase!important;margin-bottom:10px!important;}
+
+/* ── Home Dashboard ── */
+.dash-challenge{background:linear-gradient(135deg,rgba(129,140,248,.15),rgba(34,211,238,.08));border:1px solid rgba(129,140,248,.2)!important;border-radius:16px!important;padding:16px!important;}
+.dash-ring-wrap{display:flex;align-items:center;gap:16px;}
+.dash-ring-svg{flex-shrink:0;}
+.dash-ring-info{flex:1;}
+.dash-ring-day{font-size:28px;font-weight:900;color:#818cf8;line-height:1;}
+.dash-ring-of{font-size:11px;color:var(--muted);margin-top:2px;}
+.dash-ring-label{font-size:12px;font-weight:700;color:var(--text);margin-top:6px;}
+.dash-stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px;}
+.dash-stat{background:rgba(255,255,255,.04);border-radius:10px;padding:8px 4px;text-align:center;}
+.dash-stat-v{font-size:16px;font-weight:900;}
+.dash-stat-l{font-size:8px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:2px;}
+
+/* ── Today Bar ── */
+.today-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;}
+.today-macro{background:var(--surface);border:1px solid var(--brd);border-radius:12px;padding:10px 12px;}
+.today-macro-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;}
+.today-macro-label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);}
+.today-macro-val{font-size:14px;font-weight:900;}
+.today-macro-bar{height:3px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden;}
+.today-macro-fill{height:100%;border-radius:2px;transition:width .5s ease;}
+
+/* ── Meal slots ── */
+.meal-slot-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;}
+.meal-slot{background:var(--surface);border:1px solid var(--brd);border-radius:12px;padding:10px;cursor:pointer;transition:border-color .15s;}
+.meal-slot.has-meal{border-color:rgba(255,255,255,.12);}
+.meal-slot-em{font-size:22px;margin-bottom:4px;}
+.meal-slot-type{font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-bottom:2px;}
+.meal-slot-name{font-size:11px;font-weight:700;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.meal-slot-kcal{font-size:9px;color:var(--muted);margin-top:2px;}
+.meal-slot-empty{font-size:11px;color:rgba(255,255,255,.25);font-weight:600;}
+
+/* ── Log buttons ── */
+.log-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:8px;}
+.log-btn{background:var(--surface);border:1px solid var(--brd);border-radius:12px;padding:10px;display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--text);font-family:'Nunito',sans-serif;text-align:left;}
+.log-btn-em{font-size:20px;flex-shrink:0;}
+.log-btn-label{font-size:9px;font-weight:700;color:var(--muted);text-transform:uppercase;}
+.log-btn-val{font-size:13px;font-weight:800;}
+.log-btn.done .log-btn-val{color:#3fb950;}
+
+/* ── Training page ── */
+.day-tab-row{display:flex;gap:4px;margin-bottom:10px;}
+.wk-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px;}
+.wk-nav-btn{width:34px;height:34px;border-radius:10px;border:1px solid var(--brd);background:var(--surface);color:var(--muted);font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.wk-label{font-size:13px;font-weight:800;color:var(--text);}
+.ex-card{background:var(--surface)!important;border-radius:12px!important;padding:12px!important;margin-bottom:8px!important;border:1px solid var(--brd)!important;}
+.warmup-chip{padding:5px 10px;border-radius:20px;border:none;cursor:pointer;font-size:9px;font-weight:700;background:var(--surface2);color:var(--muted);font-family:'Nunito',sans-serif;transition:background .15s,color .15s;}
+.warmup-chip.on{background:rgba(245,158,11,.15);color:#f59e0b;}
+.cooldown-chip{padding:5px 10px;border-radius:20px;border:none;cursor:pointer;font-size:9px;font-weight:700;background:var(--surface2);color:var(--muted);font-family:'Nunito',sans-serif;transition:background .15s,color .15s;}
+.cooldown-chip.on{background:rgba(59,130,246,.15);color:#60a5fa;}
+
+/* ── Recipe cards ── */
+.recipe-card{background:var(--surface)!important;border:1px solid var(--brd)!important;border-radius:12px!important;padding:12px!important;}
+.pick-card{background:var(--surface)!important;border:1px solid var(--brd)!important;border-radius:12px!important;}
+.pick-card.sel{background:rgba(99,102,241,.12)!important;border-color:rgba(99,102,241,.5)!important;}
+.meal-card{background:var(--surface)!important;border-radius:12px!important;padding:12px!important;border:1px solid var(--brd)!important;}
+
+/* ── Inputs ── */
+input[type=text],input[type=number],select,textarea{background:var(--surface2)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:8px!important;color:var(--text)!important;}
+input[type=text]::placeholder,input[type=number]::placeholder,textarea::placeholder{color:var(--muted)!important;}
+select option{background:#1e2430;}
+
+/* ── Toggle/Supps buttons ── */
+.toggle-btn{background:var(--surface2)!important;color:var(--muted)!important;border-radius:8px!important;}
+.toggle-btn.on{background:rgba(16,185,129,.15)!important;color:#34d399!important;}
+
+/* ── Essen tabs ── */
+.essen-tab{background:var(--surface)!important;color:var(--muted)!important;border-radius:9px!important;}
+.essen-tab.active{background:rgba(129,140,248,.15)!important;color:#818cf8!important;}
+.shop-tab{background:var(--surface)!important;color:var(--muted)!important;}
+.shop-tab.active{background:rgba(129,140,248,.15)!important;color:#818cf8!important;}
+
+/* ── Nav btns ── */
+.nav-btn{background:var(--surface)!important;border:1px solid var(--brd)!important;color:var(--text)!important;}
+.btn-primary{background:linear-gradient(135deg,#818cf8,#6366f1)!important;border:none!important;border-radius:12px!important;font-weight:800!important;}
+.btn-fill{background:rgba(35,134,54,.3)!important;color:#3fb950!important;border-radius:10px!important;}
+.btn-clear{background:rgba(218,55,51,.15)!important;color:#f85149!important;border-radius:10px!important;}
+.btn-reset{border:1px solid var(--brd)!important;color:var(--muted)!important;}
+.num-ctrl button{background:var(--surface)!important;border:1px solid var(--brd)!important;color:var(--text)!important;}
+.num-row{background:var(--surface)!important;border-radius:10px!important;}
+.totals-bar{background:var(--surface2)!important;border-radius:12px!important;}
 </style>
 </head>
 <body>
@@ -1200,6 +1291,7 @@ function render(){
   }
   app.style.display="block";btApp.style.display="none";
   document.getElementById("v2-tabs").style.display="flex";
+  document.querySelectorAll('#v2-tabs .tab').forEach(function(t){t.classList.toggle('active',t.id==='tab-'+state.page);});
   try{
     if(!state.config && state.page!=="train"){app.innerHTML=renderSetup();return;}
     let wi=getWI(),ct=getCT();
@@ -1216,7 +1308,9 @@ function render(){
     else if(state.page==="essen")pageTitle="Essen & Rezepte";
     else if(state.page==="cfg")pageTitle="Setup";
     let uLabel=state.user==="b"?"🏊‍♀️ Beata":"💪 Philipp";
-    app.innerHTML=`<div class="hdr" style="display:flex;align-items:center;justify-content:space-between"><span class="logo" style="font-size:13px">🏠 ${pageTitle}</span><span style="display:flex;align-items:center;gap:8px"><span style="font-size:9px;color:#64748b">${state.config?("W"+wi.week+" · "+ct.kcal+"kcal"):""}</span><button class="usr-sw" onclick="pickUser()" style="font-size:10px">${uLabel}</button></span></div><div class="main">${content}</div>`;
+    let pageIcons={home:"🏠",train:"💪",essen:"🍽️",cfg:"⚙️"};
+    let pageIco=pageIcons[state.page]||"";
+    app.innerHTML=`<div class="hdr"><span style="font-size:15px;font-weight:800;display:flex;align-items:center;gap:6px"><span>${pageIco}</span><span>${pageTitle}</span></span><span style="display:flex;align-items:center;gap:8px">${state.config?`<span style="font-size:9px;color:var(--muted);background:var(--surface2);padding:3px 7px;border-radius:8px">W${wi.week} · ${ct.kcal} kcal</span>`:""}  <button class="usr-sw" onclick="pickUser()">${uLabel}</button></span></div><div class="main">${content}</div>`;
   }catch(e){
     app.innerHTML=`<div style="padding:20px;color:#f43f5e;font-size:13px"><b>Fehler:</b><br>${e.message||e}<br><small>${e.stack||""}</small></div>`;
   }
@@ -1224,63 +1318,163 @@ function render(){
 
 function renderHome(wi,ct){
   let l=state.config?getLog():{};
-  let kcalPct=l.kcal&&ct.kcal?Math.round(l.kcal/ct.kcal*100):0;
   let today=state.date;
   let dm=state.config?SLOTS.map(sl=>({...sl,meal:getMeal(today,sl.key)})):[];
-  let hasAnyMeal=dm.some(s=>s.meal);
-  let uName=state.user==="b"?"Beata":"Philipp";
-  let uEm=state.user==="b"?"🏊‍♀️":"💪";
   let hour=new Date().getHours();
   let greet=hour<12?"Guten Morgen":hour<18?"Hallo":"Guten Abend";
-  return `<div style="padding-bottom:10px">
-<div style="text-align:center;padding:14px 0 8px">
-<div style="font-size:2.2rem">${uEm}</div>
-<div style="font-size:18px;font-weight:800;margin:4px 0">${greet}, ${uName}!</div>
-<div style="font-size:10px;color:#64748b">Dein persönliches Training & Ernährungs-Hub</div>
+  let dayNum=state.config?Math.floor((pD(today)-pD(state.config.sd))/864e5)+1:0;
+  let dayNum2=Math.max(1,Math.min(90,dayNum));
+  let pct=Math.round(dayNum2/90*100);
+  let circ=2*Math.PI*26;
+  let dash=circ*(1-pct/100);
+  let streak=getStreak();
+  let dLeft=getDaysLeft();
+  // macros
+  let kcalPct=l.kcal&&ct.kcal?Math.min(100,Math.round(l.kcal/ct.kcal*100)):0;
+  let protPct=l.protein?Math.min(100,Math.round(l.protein/200*100)):0;
+  let stepPct=l.steps?Math.min(100,Math.round(l.steps/9000*100)):0;
+  let waterPct=l.water?Math.min(100,Math.round(l.water/3.5*100)):0;
+
+  if(!state.config) return `<div style="padding:20px">
+<div style="text-align:center;padding:24px 0 16px">
+<div style="font-size:3rem;margin-bottom:8px">💪</div>
+<div style="font-size:22px;font-weight:900;margin-bottom:4px">${greet}, Philipp!</div>
+<div style="font-size:12px;color:var(--muted)">Bereit für die 90-Tage-Challenge?</div>
+</div>
+<div style="background:linear-gradient(135deg,rgba(129,140,248,.15),rgba(99,102,241,.08));border:1px solid rgba(129,140,248,.25);border-radius:18px;padding:20px;margin-bottom:12px;text-align:center">
+<div style="font-size:32px;margin-bottom:10px">🎯</div>
+<div style="font-size:17px;font-weight:800;margin-bottom:6px">90 Tage Challenge starten</div>
+<div style="font-size:11px;color:var(--muted);margin-bottom:16px;line-height:1.5">Personalisierter Trainings- und Ernährungsplan<br>für 90 Tage Transformation</div>
+<button class="btn-primary" style="padding:14px 32px;font-size:14px;border-radius:14px" onclick="state.page='cfg';render()">Jetzt einrichten →</button>
+</div>
+<div style="background:var(--surface);border:1px solid var(--brd);border-radius:14px;padding:14px;display:flex;align-items:center;gap:12px;cursor:pointer" onclick="state.page='essen';state.eView='alle';render()">
+<div style="font-size:2rem;background:rgba(16,185,129,.1);border-radius:10px;width:46px;height:46px;display:flex;align-items:center;justify-content:center">📚</div>
+<div><div style="font-size:13px;font-weight:700;color:#34d399">Rezepte durchstöbern</div><div style="font-size:10px;color:var(--muted)">${GK_REZEPTE.length}+ proteinreiche Rezepte</div></div>
+<div style="margin-left:auto;color:var(--muted);font-size:18px">›</div>
+</div></div>`;
+
+  return `<div style="padding:0 0 10px">
+
+<!-- Challenge Progress -->
+<div class="card dash-challenge" style="margin-bottom:8px">
+<div class="dash-ring-wrap">
+<div class="dash-ring-svg">
+<svg width="72" height="72" viewBox="0 0 72 72">
+<circle cx="36" cy="36" r="26" fill="none" stroke="rgba(129,140,248,.12)" stroke-width="6"/>
+<circle cx="36" cy="36" r="26" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round"
+  stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${dash.toFixed(1)}"
+  transform="rotate(-90 36 36)"/>
+<defs><linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient></defs>
+<text x="36" y="33" text-anchor="middle" fill="#818cf8" font-size="12" font-weight="900" font-family="Nunito,sans-serif">${dayNum2}</text>
+<text x="36" y="44" text-anchor="middle" fill="#7d8590" font-size="7" font-family="Nunito,sans-serif">/ 90</text>
+</svg>
+</div>
+<div class="dash-ring-info">
+<div class="dash-ring-day">${pct}%</div>
+<div class="dash-ring-of">Challenge abgeschlossen</div>
+<div style="margin-top:8px;height:3px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden"><div style="height:100%;width:${pct}%;background:linear-gradient(90deg,#818cf8,#22d3ee);border-radius:2px"></div></div>
+</div>
+</div>
+<div class="dash-stats-row">
+<div class="dash-stat"><div class="dash-stat-v" style="color:#818cf8">${wi.week}</div><div class="dash-stat-l">Woche</div></div>
+<div class="dash-stat"><div class="dash-stat-v" style="color:#f59e0b">${dLeft}</div><div class="dash-stat-l">Tage noch</div></div>
+<div class="dash-stat"><div class="dash-stat-v" style="color:#f97316">${streak}🔥</div><div class="dash-stat-l">Streak</div></div>
+<div class="dash-stat"><div class="dash-stat-v" style="color:#34d399">${ct.kcal}</div><div class="dash-stat-l">kcal Ziel</div></div>
+</div>
 </div>
 
-<div class="card" style="margin-bottom:8px;cursor:pointer;border:1.5px solid #2e8bc044" onclick="state.page='bandscheiben';trView(0);render()">
-<div style="display:flex;align-items:center;gap:10px">
-<div style="font-size:2rem;background:#0a2540;border-radius:10px;width:50px;height:50px;display:flex;align-items:center;justify-content:center">🏊‍♀️</div>
-<div>
-<div style="font-size:13px;font-weight:700;color:#2e8bc0">Bandscheiben schonend</div>
-<div style="font-size:10px;color:#64748b">Aqua-Pool &amp; Home-Training</div>
-<div style="font-size:9px;color:#2e8bc0aa;margin-top:2px">Rückengerechte Übungen · 3 Einheiten</div>
+<!-- Heute Log -->
+<div style="margin-bottom:8px">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+<div style="font-size:14px;font-weight:800">Heute — ${fmtD(today)}</div>
+<div style="display:flex;gap:6px">
+<button class="nav-btn" style="padding:4px 10px;font-size:14px" onclick="chDate(-1)">‹</button>
+<button class="nav-btn" style="padding:4px 10px;font-size:14px" onclick="chDate(1)">›</button>
 </div>
-<div style="margin-left:auto;color:#2e8bc0;font-size:20px">→</div>
+</div>
+<div class="today-bar">
+<div class="today-macro">
+<div class="today-macro-top"><span class="today-macro-label">Kalorien</span><span class="today-macro-val" style="color:${kcalPct>=90&&kcalPct<=110?"#34d399":kcalPct>110?"#f85149":"#818cf8"}">${l.kcal||0}</span></div>
+<div class="today-macro-bar"><div class="today-macro-fill" style="width:${kcalPct}%;background:${kcalPct>=90&&kcalPct<=110?"#34d399":kcalPct>110?"#f85149":"#818cf8"}"></div></div>
+<div style="font-size:8px;color:var(--muted);margin-top:4px">Ziel: ${ct.kcal} kcal</div>
+</div>
+<div class="today-macro">
+<div class="today-macro-top"><span class="today-macro-label">Protein</span><span class="today-macro-val" style="color:${protPct>=90?"#34d399":"#f85149"}">${l.protein||0}g</span></div>
+<div class="today-macro-bar"><div class="today-macro-fill" style="width:${protPct}%;background:${protPct>=90?"#34d399":"#f85149"}"></div></div>
+<div style="font-size:8px;color:var(--muted);margin-top:4px">Ziel: 200 g</div>
+</div>
+<div class="today-macro">
+<div class="today-macro-top"><span class="today-macro-label">Schritte</span><span class="today-macro-val" style="color:${stepPct>=100?"#34d399":"#e3b341"}">${(l.steps||0).toLocaleString('de')}</span></div>
+<div class="today-macro-bar"><div class="today-macro-fill" style="width:${stepPct}%;background:${stepPct>=100?"#34d399":"#e3b341"}"></div></div>
+<div style="font-size:8px;color:var(--muted);margin-top:4px">Ziel: 9.000</div>
+</div>
+<div class="today-macro">
+<div class="today-macro-top"><span class="today-macro-label">Wasser</span><span class="today-macro-val" style="color:${waterPct>=100?"#34d399":"#22d3ee"}">${(l.water||0).toFixed(1)}L</span></div>
+<div class="today-macro-bar"><div class="today-macro-fill" style="width:${waterPct}%;background:${waterPct>=100?"#34d399":"#22d3ee"}"></div></div>
+<div style="font-size:8px;color:var(--muted);margin-top:4px">Ziel: 3,5 L</div>
+</div>
 </div>
 </div>
 
-${state.config?`<div class="card" style="margin-bottom:8px;border:1.5px solid #6366f144">
-<div style="font-size:10px;font-weight:700;color:#64748b;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">📋 HEUTE · ${new Date().toLocaleDateString('de',{weekday:'short',day:'numeric',month:'short'})}</div>
-${hasAnyMeal?`<div style="display:flex;gap:4px;flex-wrap:wrap">${dm.filter(s=>s.meal).map(s=>`<div style="flex:1;min-width:80px;background:#0f172a;border-radius:8px;padding:6px;cursor:pointer" onclick="state.page='essen';state.eView='tag';render()"><div style="font-size:16px">${s.meal.em}</div><div style="font-size:9px;color:#64748b">${s.label}</div><div style="font-size:10px;font-weight:600;margin-top:1px">${s.meal.n.length>14?s.meal.n.slice(0,14)+'…':s.meal.n}</div></div>`).join('')}</div>`:`<div style="text-align:center;padding:12px;color:#475569;font-size:11px" onclick="state.page='essen';state.eView='tag';render()">Noch keine Mahlzeiten geplant<br><span style="color:#6366f1;font-size:12px;font-weight:600">→ Zur Ernährung</span></div>`}
+<!-- Log Buttons -->
+<div class="log-grid" style="margin-bottom:8px">
+${[
+  ["Gewicht","weight",l.weight||"–","kg","#818cf8",l.weight>0],
+  ["Schlaf","sleep",l.sleep||"–","h","#a78bfa",l.sleep>0],
+  ["Schritte","steps",(l.steps||0).toLocaleString('de'),"","#e3b341",l.steps>0],
+  ["Wasser","water",(l.water||0).toFixed(1)+"L","","#22d3ee",l.water>0],
+].map(([label,key,val,unit,col,done])=>`<button class="log-btn ${done?"done":""}" onclick="state.page='home';render()" style="border-color:${done?"rgba(255,255,255,.12)":"var(--brd)"}">
+<div class="log-btn-em" style="font-size:18px;background:${col}22;width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center">${key==="weight"?"⚖️":key==="sleep"?"🌙":key==="steps"?"👟":"💧"}</div>
+<div><div class="log-btn-label">${label}</div><div class="log-btn-val" style="color:${done?"#34d399":col}">${val}${unit}</div></div>
+</button>`).join("")}
 </div>
 <div class="card" style="margin-bottom:8px">
-<div style="font-size:10px;font-weight:700;color:#64748b;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">📊 WOCHE ${wi.week} STATUS</div>
-<div style="display:flex;gap:6px;justify-content:space-around;text-align:center">
-<div><div style="font-size:15px;font-weight:800;color:#6366f1">${wi.week}</div><div style="font-size:9px;color:#64748b">Woche</div></div>
-<div><div style="font-size:15px;font-weight:800;color:#f59e0b">${getDaysLeft()}</div><div style="font-size:9px;color:#64748b">Tage noch</div></div>
-<div><div style="font-size:15px;font-weight:800;color:#10b981">${getStreak()}</div><div style="font-size:9px;color:#64748b">🔥 Streak</div></div>
-<div><div style="font-size:15px;font-weight:800;color:#f43f5e">${ct.kcal}</div><div style="font-size:9px;color:#64748b">kcal Ziel</div></div>
+${numIn("Gewicht","weight",l.weight,0.1,"kg")}
+${numIn("Kalorien","kcal",l.kcal,50,"")}
+${numIn("Protein","protein",l.protein,5,"g")}
+${numIn("Schlaf","sleep",l.sleep,0.5,"h")}
+${numIn("Schritte","steps",l.steps,500,"")}
+${numIn("Wasser","water",l.water,0.25,"L")}
 </div>
-</div>`:`<div class="card" style="margin-bottom:8px;text-align:center;padding:16px;border:1.5px dashed #334155">
-<div style="font-size:28px;margin-bottom:6px">⚙️</div>
-<div style="font-size:12px;color:#e2e8f0;font-weight:600;margin-bottom:4px">90 Tage Challenge einrichten</div>
-<div style="font-size:10px;color:#64748b;margin-bottom:10px">Starte deine persönliche Challenge</div>
-<button class="btn-primary" style="width:auto;padding:10px 20px;font-size:12px" onclick="state.page='cfg';render()">Jetzt einrichten →</button>
-</div>`}
 
-<div class="card" style="cursor:pointer;border:1.5px solid #10b98144" onclick="state.page='essen';state.eView='alle';render()">
-<div style="display:flex;align-items:center;gap:10px">
-<div style="font-size:2rem;background:#064e3b;border-radius:10px;width:50px;height:50px;display:flex;align-items:center;justify-content:center">📚</div>
-<div>
-<div style="font-size:13px;font-weight:700;color:#10b981">Goodbye Kilos Rezepte</div>
-<div style="font-size:10px;color:#64748b">${GK_REZEPTE.length} proteinreiche Rezepte</div>
-<div style="font-size:9px;color:#10b981aa;margin-top:2px">Tippe um zu kochen</div>
+<!-- Training heute -->
+<div style="display:flex;gap:6px;margin-bottom:8px">
+<button style="flex:1;padding:11px;border-radius:12px;border:none;cursor:pointer;font-family:'Nunito',sans-serif;font-weight:800;font-size:12px;background:${l.trained?"rgba(35,134,54,.3)":"rgba(129,140,248,.15)"};color:${l.trained?"#3fb950":"#818cf8"}" onclick="setLog('trained',${!l.trained})">${l.trained?"✓ Trainiert heute!":"💪 Training abhaken"}</button>
+<button style="flex:1;padding:11px;border-radius:12px;border:none;cursor:pointer;font-family:'Nunito',sans-serif;font-weight:800;font-size:12px;background:rgba(129,140,248,.1);color:#818cf8" onclick="state.page='train';render()">📅 Trainingsplan →</button>
 </div>
-<div style="margin-left:auto;color:#10b981;font-size:20px">→</div>
+
+<!-- Supplemente -->
+<div class="card" style="margin-bottom:8px">
+<div class="section-hdr">💊 Supplemente heute</div>
+<div style="display:flex;flex-wrap:wrap;gap:5px">
+${[["supWhey","🥛 Whey"],["supCreatin","💊 Kreatin"],["supVitamin","🍊 Vitamine"],["supOmega","🐟 Omega-3"]].map(([k,label])=>`<button onclick="setLog('${k}',${!l[k]})" style="padding:6px 12px;border-radius:20px;border:none;cursor:pointer;font-size:10px;font-weight:700;font-family:'Nunito',sans-serif;background:${l[k]?"rgba(52,211,153,.15)":"var(--surface2)"};color:${l[k]?"#34d399":"var(--muted)"};transition:all .15s">${l[k]?"✓ ":""}${label}</button>`).join("")}
 </div>
 </div>
+
+<!-- Heute Mahlzeiten -->
+<div style="margin-bottom:8px">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+<div style="font-size:13px;font-weight:800">🍽️ Mahlzeiten heute</div>
+<button style="font-size:10px;color:#818cf8;font-weight:700;background:none;border:none;cursor:pointer;font-family:'Nunito',sans-serif" onclick="state.page='essen';state.eView='tag';render()">Alle →</button>
+</div>
+<div class="meal-slot-row">
+${dm.map(s=>`<div class="meal-slot ${s.meal?"has-meal":""}" onclick="state.page='essen';state.eView='tag';render()" style="border-left:2px solid ${s.col}">
+<div class="meal-slot-em">${s.meal?s.meal.em:"+"}</div>
+<div class="meal-slot-type" style="color:${s.col}">${s.label}</div>
+${s.meal?`<div class="meal-slot-name">${s.meal.n}</div><div class="meal-slot-kcal">${s.meal.k} kcal · P:${s.meal.p}g</div>`:
+`<div class="meal-slot-empty">Auswählen</div>`}
+</div>`).join("")}
+</div>
+</div>
+
+<!-- 3 gute Dinge -->
+<div class="card" style="margin-bottom:8px">
+<div class="section-hdr">✨ 3 Gute Dinge heute</div>
+<input type="text" value="${l.good1||""}" placeholder="Was war heute gut?" onchange="setLog('good1',this.value)" style="width:100%;padding:8px 10px;margin-bottom:5px;box-sizing:border-box;font-size:12px">
+<input type="text" value="${l.good2||""}" placeholder="Worauf bin ich stolz?" onchange="setLog('good2',this.value)" style="width:100%;padding:8px 10px;margin-bottom:5px;box-sizing:border-box;font-size:12px">
+<input type="text" value="${l.good3||""}" placeholder="Was hat mir Energie gegeben?" onchange="setLog('good3',this.value)" style="width:100%;padding:8px 10px;box-sizing:border-box;font-size:12px">
+</div>
+
 </div>`;
 }
 
@@ -1412,27 +1606,38 @@ function renderTrain(wi){
   let cdDone=wo.cooldown||[];
   let curWeek=getWI().week;
   let isCurrentWeek=(state.selWeek===null||state.selWeek===curWeek);
-  return `<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:8px">
-<button onclick="state.selWeek=Math.max(1,(state.selWeek===null?${curWeek}:state.selWeek)-1);render()" style="background:#1e293b;border:1px solid #334155;border-radius:8px;color:#94a3b8;font-size:16px;width:32px;height:32px;cursor:pointer;line-height:1">◀</button>
-<div style="text-align:center"><div style="font-size:12px;font-weight:700;color:#94a3b8">Woche ${wi.week}/12${wi.dl?" — DELOAD 🔄":""}</div>${isCurrentWeek?"":"<button onclick=\"state.selWeek=null;render()\" style=\"font-size:9px;padding:2px 6px;border-radius:4px;border:none;background:#0ea5e9;color:#fff;cursor:pointer;margin-top:2px\">Aktuelle Woche</button>"}</div>
-<button onclick="state.selWeek=Math.min(12,(state.selWeek===null?${curWeek}:state.selWeek)+1);render()" style="background:#1e293b;border:1px solid #334155;border-radius:8px;color:#94a3b8;font-size:16px;width:32px;height:32px;cursor:pointer;line-height:1">▶</button>
+  return `<div class="wk-nav">
+<button class="wk-nav-btn" onclick="state.selWeek=Math.max(1,(state.selWeek===null?${curWeek}:state.selWeek)-1);render()">◀</button>
+<div style="text-align:center">
+<div class="wk-label">Woche ${wi.week} / 12${wi.dl?" — DELOAD 🔄":""}</div>
+${isCurrentWeek?"":
+`<button onclick="state.selWeek=null;render()" style="font-size:9px;padding:2px 8px;border-radius:6px;border:none;background:rgba(14,165,233,.2);color:#38bdf8;cursor:pointer;font-family:'Nunito',sans-serif;font-weight:700;margin-top:3px">Aktuelle Woche</button>`}
 </div>
-<div style="display:flex;gap:4px;margin-bottom:12px">${PD.map((d,i)=>`<button class="day-tab ${state.selDay===i?"active":""}" style="--c:${d.col}" onclick="state.selDay=${i};render()">${d.sh}</button>`).join("")}</div>
-<div style="font-size:16px;font-weight:800;color:${plan.col};margin-bottom:4px">${plan.name}</div>
+<button class="wk-nav-btn" onclick="state.selWeek=Math.min(12,(state.selWeek===null?${curWeek}:state.selWeek)+1);render()">▶</button>
+</div>
+<div class="day-tab-row">${PD.map((d,i)=>`<button class="day-tab ${state.selDay===i?"active":""}" style="--c:${d.col}" onclick="state.selDay=${i};render()">${d.sh}</button>`).join("")}</div>
+<div style="font-size:16px;font-weight:800;color:${plan.col};margin-bottom:10px;padding:0 2px">${plan.name}</div>
 
 <!-- ENERGIE & TIMER -->
-<div class="card" style="margin-bottom:6px">
-<div style="display:flex;gap:8px;align-items:center;margin-bottom:6px">
-<div style="flex:1"><div style="font-size:9px;color:#64748b;margin-bottom:2px">ENERGIE VOR TRAINING</div>
-<div style="display:flex;gap:3px">${[1,2,3,4,5].map(v=>`<button onclick="updWoField('energy',${v})" style="width:28px;height:28px;border-radius:6px;border:none;cursor:pointer;font-size:12px;background:${(wo.energy||0)>=v?"#f59e0b":"#0f172a"};color:${(wo.energy||0)>=v?"#000":"#475569"}">${v<=2?"😴":v<=3?"😐":v<=4?"💪":"🔥"}</button>`).join("")}</div></div>
-<div style="flex:1"><div style="font-size:9px;color:#64748b;margin-bottom:2px">DAUER (MIN)</div>
-<input type="number" value="${wo.duration||""}" placeholder="z.B. 45" onchange="updWoField('duration',+this.value)" style="width:100%;padding:6px;background:#0f172a;border:1px solid #334155;border-radius:6px;color:#22d3ee;font-size:14px;font-weight:700;text-align:center"></div>
-</div></div>
+<div class="card" style="margin-bottom:8px">
+<div style="display:flex;gap:10px;align-items:center">
+<div style="flex:1">
+<div class="section-hdr" style="margin-bottom:6px">Energie</div>
+<div style="display:flex;gap:4px">${[1,2,3,4,5].map(v=>`<button onclick="updWoField('energy',${v})" style="width:32px;height:32px;border-radius:9px;border:1px solid ${(wo.energy||0)>=v?"rgba(245,158,11,.4)":"var(--brd)"};cursor:pointer;font-size:13px;background:${(wo.energy||0)>=v?"rgba(245,158,11,.15)":"var(--surface2)"};transition:all .15s">${v<=2?"😴":v<=3?"😐":v<=4?"💪":"🔥"}</button>`).join("")}
+</div>
+</div>
+<div style="flex:1">
+<div class="section-hdr" style="margin-bottom:6px">Dauer (Min)</div>
+<input type="number" value="${wo.duration||""}" placeholder="z.B. 45" onchange="updWoField('duration',+this.value)" style="width:100%;padding:8px;font-size:15px;font-weight:800;text-align:center;color:#22d3ee">
+</div>
+</div>
+</div>
 
 <!-- WARMUP -->
-<div class="card" style="margin-bottom:6px">
-<div style="font-size:10px;font-weight:700;color:#f59e0b;margin-bottom:4px">🔥 WARM-UP</div>
-<div style="display:flex;flex-wrap:wrap;gap:3px">${WARMUPS.map((w,i)=>`<button onclick="togWarmup(${i})" style="padding:4px 8px;border-radius:6px;border:none;cursor:pointer;font-size:9px;font-weight:600;background:${wuDone.includes(i)?"#854d0e":"#0f172a"};color:${wuDone.includes(i)?"#fbbf24":"#64748b"}">${wuDone.includes(i)?"✓ ":""}${w}</button>`).join("")}</div>
+<div class="card" style="margin-bottom:8px">
+<div class="section-hdr">🔥 Warm-Up</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px">${WARMUPS.map((w,i)=>`<button class="warmup-chip ${wuDone.includes(i)?"on":""}" onclick="togWarmup(${i})">${wuDone.includes(i)?"✓ ":""}${w}</button>`).join("")}
+</div>
 </div>
 
 <!-- EXERCISES -->
@@ -1451,31 +1656,35 @@ ${plan.mov.map((mov,idx)=>{
   let curAvg=curReps.length?Math.round(curReps.reduce((a,r)=>a+r,0)/curReps.length):0;
   let allMax=curReps.length>=n&&curReps.every(r=>r>=25);
   let improved=curAvg>prevAvg&&prevAvg>0;
-  return `<div class="ex-card" style="border-left:3px solid ${plan.col}30"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><div style="font-size:9px;color:${plan.col};font-weight:600;text-transform:uppercase">${mov}${exDemo(ex.n)}</div><select onchange="updExField(${idx},'band',this.value)" style="padding:2px 4px;background:${bandCol?bandCol.c+"20":"#0f172a"};border:1px solid ${bandCol?bandCol.c:"#334155"};border-radius:4px;color:${bandCol?bandCol.c:"#64748b"};font-size:9px;font-weight:700">${BANDS.map(b=>`<option value="${b.n}"${(ex.band||"Kein")===b.n?" selected":""}>${b.n}</option>`).join("")}</select></div>
-<select onchange="updEx(${idx},this.value)" style="width:100%;padding:6px;background:#0f172a;border:1px solid #334155;border-radius:6px;color:#e2e8f0;font-size:11px;margin-bottom:3px">${opts.map(o=>`<option${o===ex.n?" selected":""}>${o}</option>`).join("")}</select>
-${prevReps.length?`<div style="font-size:8px;color:#64748b;margin-bottom:3px;padding:3px 6px;background:#0f172a;border-radius:4px">📊 Letzte Woche: ${prevReps.join(" · ")} Wdh${prevBand&&prevBand!=="Kein"?" · Band: "+prevBand:""} · Ø ${prevAvg}</div>`:""}
-<div style="font-size:9px;color:#64748b;margin-bottom:4px">${n} Sätze · 10–25 Wdh · RIR 0</div>
-<div style="display:flex;gap:5px;align-items:flex-start">${Array.from({length:n}).map((_,si)=>{let s=ex.s&&ex.s[si];let pR=prevReps[si];return `<div style="display:flex;flex-direction:column;align-items:center;gap:2px"><button class="set-btn ${s&&s.d?"done":""}" onclick="togSet(${idx},${si})">${s&&s.d?"✓":si+1}</button><input type="number" placeholder="w" value="${s&&s.r?s.r:""}" onchange="setReps(${idx},${si},+this.value)" style="width:32px;text-align:center;padding:1px;font-size:9px;background:#0f172a;border:1px solid ${s&&s.r&&pR?(s.r>pR?"#22c55e":s.r<pR?"#f43f5e":"#334155"):"#1e293b"};border-radius:3px;color:${s&&s.r&&pR?(s.r>pR?"#22c55e":s.r<pR?"#f43f5e":"#94a3b8"):"#94a3b8"}">${pR?`<div style="font-size:7px;color:#475569;margin-top:1px">${pR}</div>`:""}</div>`;}).join("")}</div>
-${allMax?`<div style="margin-top:4px;padding:4px 8px;background:#854d0e;border-radius:6px;font-size:10px;color:#fbbf24;font-weight:700;text-align:center">⬆️ Alle Sätze 25+ Wdh — BAND STEIGERN!</div>`:""}
-${improved&&!allMax?`<div style="margin-top:4px;font-size:9px;color:#22c55e">📈 Gesteigert! Ø ${prevAvg} → ${curAvg} Wdh (+${curAvg-prevAvg})</div>`:""}
+  return `<div class="ex-card" style="border-left:3px solid ${plan.col}">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+<div style="font-size:10px;color:${plan.col};font-weight:800;text-transform:uppercase;letter-spacing:.5px">${mov}${exDemo(ex.n)}</div>
+<select onchange="updExField(${idx},'band',this.value)" style="padding:3px 6px;background:${bandCol?bandCol.c+"20":"var(--surface2)"};border:1px solid ${bandCol?bandCol.c+"60":"var(--brd)"};border-radius:6px;color:${bandCol?bandCol.c:"var(--muted)"};font-size:9px;font-weight:700">${BANDS.map(b=>`<option value="${b.n}"${(ex.band||"Kein")===b.n?" selected":""}>${b.n}</option>`).join("")}</select>
+</div>
+<select onchange="updEx(${idx},this.value)" style="width:100%;padding:7px;font-size:12px;margin-bottom:6px">${opts.map(o=>`<option${o===ex.n?" selected":""}>${o}</option>`).join("")}</select>
+${prevReps.length?`<div style="font-size:8px;color:var(--muted);margin-bottom:6px;padding:4px 8px;background:rgba(255,255,255,.03);border-radius:6px;border:1px solid var(--brd)">📊 Letzte Woche: ${prevReps.join(" · ")} Wdh${prevBand&&prevBand!=="Kein"?" · "+prevBand:""} · Ø <strong>${prevAvg}</strong></div>`:""}
+<div style="font-size:9px;color:var(--muted);margin-bottom:8px;font-weight:600">${n} Sätze · 10–25 Wdh · RIR 0</div>
+<div style="display:flex;gap:6px;align-items:flex-start">${Array.from({length:n}).map((_,si)=>{let s=ex.s&&ex.s[si];let pR=prevReps[si];let rc=s&&s.r&&pR?(s.r>pR?"#22c55e":s.r<pR?"#f85149":"var(--muted)"):"var(--muted)";return `<div style="display:flex;flex-direction:column;align-items:center;gap:3px;flex:1;max-width:44px"><button class="set-btn ${s&&s.d?"done":""}" style="width:36px;height:36px;font-size:13px" onclick="togSet(${idx},${si})">${s&&s.d?"✓":si+1}</button><input type="number" placeholder="–" value="${s&&s.r?s.r:""}" onchange="setReps(${idx},${si},+this.value)" style="width:100%;text-align:center;padding:3px 0;font-size:10px;font-weight:700;border-color:${s&&s.r&&pR?(s.r>pR?"rgba(34,197,94,.4)":s.r<pR?"rgba(248,81,73,.4)":"var(--brd)"):"var(--brd)"};color:${rc}">${pR?`<div style="font-size:7px;color:var(--muted);margin-top:1px">⟵${pR}</div>`:""}</div>`;}).join("")}</div>
+${allMax?`<div style="margin-top:8px;padding:6px 10px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);border-radius:8px;font-size:10px;color:#f59e0b;font-weight:700">⬆️ Alle Sätze 25+ Wdh — Band steigern!</div>`:""}
+${improved&&!allMax?`<div style="margin-top:6px;font-size:9px;color:#34d399;font-weight:700">📈 Gesteigert! Ø ${prevAvg} → ${curAvg} Wdh (+${curAvg-prevAvg})</div>`:""}
 </div>`;}).join("")}
 
 <!-- COOLDOWN -->
-<div class="card" style="margin-bottom:6px;margin-top:6px">
-<div style="font-size:10px;font-weight:700;color:#3b82f6;margin-bottom:4px">❄️ COOL-DOWN & DEHNUNG</div>
-<div style="display:flex;flex-wrap:wrap;gap:3px">${COOLDOWNS.map((c,i)=>`<button onclick="togCooldown(${i})" style="padding:4px 8px;border-radius:6px;border:none;cursor:pointer;font-size:9px;font-weight:600;background:${cdDone.includes(i)?"#1e3a5f":"#0f172a"};color:${cdDone.includes(i)?"#60a5fa":"#64748b"}">${cdDone.includes(i)?"✓ ":""}${c}</button>`).join("")}</div>
+<div class="card" style="margin-bottom:8px;margin-top:2px">
+<div class="section-hdr">❄️ Cool-Down & Dehnung</div>
+<div style="display:flex;flex-wrap:wrap;gap:4px">${COOLDOWNS.map((c,i)=>`<button class="cooldown-chip ${cdDone.includes(i)?"on":""}" onclick="togCooldown(${i})">${cdDone.includes(i)?"✓ ":""}${c}</button>`).join("")}</div>
 </div>
 
 <!-- BEWERTUNG & NOTIZEN -->
-<div class="card" style="margin-bottom:6px">
-<div style="font-size:10px;font-weight:700;color:#64748b;margin-bottom:4px">⭐ BEWERTUNG</div>
-<div style="display:flex;gap:4px;margin-bottom:8px">${[1,2,3,4,5].map(v=>`<button onclick="updWoField('rating',${v})" style="font-size:22px;background:none;border:none;cursor:pointer;opacity:${(wo.rating||0)>=v?1:0.3}">${(wo.rating||0)>=v?"⭐":"☆"}</button>`).join("")}</div>
-<div style="font-size:9px;color:#64748b;margin-bottom:2px">MUSKELKATER</div>
-<input type="text" value="${wo.soreness||""}" placeholder="z.B. Beine, Schultern..." onchange="updWoField('soreness',this.value)" style="width:100%;padding:6px;background:#0f172a;border:1px solid #334155;border-radius:6px;color:#e2e8f0;font-size:11px;margin-bottom:6px;box-sizing:border-box">
-<div style="font-size:9px;color:#64748b;margin-bottom:2px">BEMERKUNGEN</div>
-<textarea placeholder="Wie lief das Training? Was war gut/schlecht?" onchange="updWoField('note',this.value)" style="width:100%;padding:6px;background:#0f172a;border:1px solid #334155;border-radius:6px;color:#e2e8f0;font-size:11px;min-height:50px;resize:vertical;box-sizing:border-box">${wo.note||""}</textarea>
-<div style="font-size:9px;color:#64748b;margin-bottom:2px;margin-top:6px">NÄCHSTES MAL STEIGERN</div>
-<input type="text" value="${wo.nextTime||""}" placeholder="z.B. Rotes Band bei Kniebeuge, +2 Wdh Liegestütze" onchange="updWoField('nextTime',this.value)" style="width:100%;padding:6px;background:#0f172a;border:1px solid #334155;border-radius:6px;color:#10b981;font-size:11px;box-sizing:border-box">
+<div class="card" style="margin-bottom:8px">
+<div class="section-hdr">⭐ Training bewerten</div>
+<div style="display:flex;gap:6px;margin-bottom:12px">${[1,2,3,4,5].map(v=>`<button onclick="updWoField('rating',${v})" style="font-size:24px;background:none;border:none;cursor:pointer;opacity:${(wo.rating||0)>=v?1:0.25};transition:opacity .15s">${(wo.rating||0)>=v?"⭐":"☆"}</button>`).join("")}</div>
+<div class="section-hdr">Muskelkater</div>
+<input type="text" value="${wo.soreness||""}" placeholder="z.B. Beine, Schultern..." onchange="updWoField('soreness',this.value)" style="width:100%;padding:8px 10px;margin-bottom:10px;box-sizing:border-box;font-size:11px">
+<div class="section-hdr">Notizen</div>
+<textarea placeholder="Wie lief das Training?" onchange="updWoField('note',this.value)" style="width:100%;padding:8px 10px;font-size:11px;min-height:50px;resize:vertical;box-sizing:border-box">${wo.note||""}</textarea>
+<div class="section-hdr" style="margin-top:10px">Nächstes Mal steigern</div>
+<input type="text" value="${wo.nextTime||""}" placeholder="z.B. Rotes Band bei Kniebeuge, +2 Wdh" onchange="updWoField('nextTime',this.value)" style="width:100%;padding:8px 10px;box-sizing:border-box;font-size:11px;color:#34d399">
 </div>`;
 }
 function updWoField(field,val){
