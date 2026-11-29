@@ -1,4 +1,4 @@
-const CACHE = 'beata-v1';
+const CACHE = 'beata-v2';
 const CORE = ['./beatas-training.html', './icon-beata.svg', './manifest-beata.json'];
 
 self.addEventListener('install', e => {
