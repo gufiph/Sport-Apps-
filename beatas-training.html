@@ -5,8 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bandscheiben schonend">
-<title>Bandscheiben schonend</title>
+<meta name="apple-mobile-web-app-title" content="Beatas Training">
+<meta name="theme-color" content="#2e8bc0">
+<title>Beatas Training</title>
+<link rel="manifest" href="manifest-beata.json">
+<link rel="apple-touch-icon" href="icon-beata.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -100400,5 +100403,6 @@ function showEqFor(mode){
 
 </script>
 <script>window.addEventListener("load",loadEq);</script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw-beata.js').catch(function(){});}</script>
 </body>
 </html>
